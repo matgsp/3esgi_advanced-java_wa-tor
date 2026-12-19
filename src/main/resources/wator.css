@@ -1,0 +1,46 @@
+/* Matches the stats panel and population chart to the sea view's dark blue / species colors. */
+
+.stats-panel {
+    -fx-background-color: darkblue;
+}
+.stats-panel .label {
+    -fx-text-fill: white;
+}
+
+.chart {
+    -fx-background-color: darkblue;
+}
+.chart-plot-background {
+    -fx-background-color: derive(darkblue, -20%);
+}
+.chart-vertical-grid-lines, .chart-horizontal-grid-lines {
+    -fx-stroke: derive(darkblue, 30%);
+}
+.axis {
+    -fx-tick-label-fill: white;
+}
+.axis-label, .chart-title {
+    -fx-text-fill: white;
+}
+.chart-legend {
+    -fx-background-color: transparent;
+}
+.chart-legend-item text {
+    -fx-fill: white;
+}
+
+.default-color0.chart-series-line {
+    -fx-stroke: limegreen;
+    -fx-stroke-width: 2px;
+}
+.default-color0.chart-legend-item-symbol {
+    -fx-background-color: limegreen, white;
+}
+
+.default-color1.chart-series-line {
+    -fx-stroke: crimson;
+    -fx-stroke-width: 2px;
+}
+.default-color1.chart-legend-item-symbol {
+    -fx-background-color: crimson, white;
+}
